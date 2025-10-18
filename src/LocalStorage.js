@@ -14,7 +14,7 @@ export default function useLocalStorage(key, intialValue) {
   });
 
   useEffect(() => {
-    localStorage.setItem(key, JSON.stringify(value), [value]);
-  });
+    localStorage.setItem(key, JSON.stringify(value));
+  }, [value]);
   return [value, setValue];
 }
